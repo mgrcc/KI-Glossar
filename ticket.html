@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket - KI-Knowledge-Base</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button id="menuToggle" class="menu-btn" type="button" aria-label="Menue ein-/ausblenden">&#9776;</button><a class="brand" href="index.html">KI-Knowledge-Base</a><div class="search-wrap"><input id="kb-search" type="search" placeholder="Begriffe durchsuchen …" autocomplete="off" aria-label="Suche"><div id="kb-results" class="search-results" hidden></div></div><div class="export-group no-print"><span class="exp-label2">Diese Seite:</span><button data-export="html" class="exp-btn" type="button" title="Als HTML-Datei herunterladen">HTML</button><button data-export="word" class="exp-btn" type="button" title="Als Word-Datei herunterladen">Word</button><button data-export="pdf" class="exp-btn print" type="button" title="Druckdialog oeffnen - dort als PDF speichern">PDF drucken / DRUCKEN</button></div></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+<main class="content">
+<article id="content"><nav class="crumb no-print"><a href="index.html">Start</a> &rsaquo; Agentensysteme</nav><h1>Ticket</h1><p class="meta">Ticket &middot; <span class="kat">Agentensysteme</span></p><p class="no-print" style="margin-top:2px"><a class="backlink" href="index.html#l1-ticket">&larr; Zurück zur Kurzerklärung (Level 1)</a></p><section><h2>Kurzdefinition</h2><p>Ein Ticket ist ein <a class="kbref" href="index.html#l1-handoff-artifact">Handoff-Artefakt</a> für eine <a class="kbref" href="index.html#l1-session">Session</a> Arbeit; es kann andere Tickets blockieren oder von ihnen blockiert sein.</p></section><section><h2>Einfache Erklärung</h2><p>Wie eine einzelne Aufgabenkarte: klar abgegrenzt, mit Abhängigkeiten zu anderen Karten.</p></section><section><h2>Fachliche Erklärung</h2><p>Steht allein oder als Kind einer <a class="kbref" href="index.html#l1-spec">Spec</a>. Aus den Block-Beziehungen der Tickets ergibt sich die Arbeitsreihenfolge.</p></section><section><h2>Einordnung</h2><p><b>Kategorie:</b> Agentensysteme</p><p><b>Verwandte Begriffe:</b> <a href="spec.html">Spec (Spezifikation)</a>, <a href="handoff-artifact.html">Handoff-Artefakt</a>, <a href="session.html">Session (Sitzung)</a></p><p><b>Abgrenzung zu ähnlichen Begriffen:</b> Ticket (eine <a class="kbref" href="index.html#l1-session">Session</a>) vs. <a class="kbref" href="index.html#l1-spec">Spec</a> (mehrere Tickets/Sessions).</p></section><section><h2>Typische Anwendungsfälle</h2><p>Zerlegung großer Vorhaben in abarbeitbare Einheiten.</p></section><section><h2>Vorteile</h2><p>Klar abgegrenzt; parallelisierbar entlang des Abhängigkeitsgraphen.</p></section><section><h2>Nachteile und Grenzen</h2><p>Abhängigkeiten müssen gepflegt werden.</p></section><section><h2>Praxisbeispiele</h2><p>Im Migrations-Spec ein &#x27;Blatt&#x27; im Ticketgraphen wählen und in eigener <a class="kbref" href="index.html#l1-session">Session</a> abarbeiten.</p></section><section><h2>Bekannte Tools oder Produkte</h2><p>Issue-Tracker (Jira, Linear, GitLab/Gitea Issues).</p></section><section><h2>Typische Missverständnisse</h2><p>&#x27;Tickets werden strikt linear abgearbeitet.&#x27; - Eher entlang ihres Abhängigkeitsgraphen.</p></section><section><h2>Quellen und Referenzen</h2><ul><li><a href="https://www.aihero.dev/ai-coding-dictionary" target="_blank" rel="noopener">AI Coding Dictionary (Matt Pocock)</a></li><li><a href="https://www.aihero.dev/ai-coding-dictionary" target="_blank" rel="noopener">AI Coding Dictionary</a></li></ul></section><footer class="kb-foot">Zeitkritische Angaben (Modelle/Tools) recherchiert: Juni 2026. Inhalte ohne Gewähr - bitte Quellen und Aktualität prüfen.</footer></article>
+</main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>KB.init({page:'term', id:'ticket'});</script>
+</body>
+</html>

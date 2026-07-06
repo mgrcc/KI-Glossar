@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filesystem (Dateisystem) - KI-Knowledge-Base</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button id="menuToggle" class="menu-btn" type="button" aria-label="Menue ein-/ausblenden">&#9776;</button><a class="brand" href="index.html">KI-Knowledge-Base</a><div class="search-wrap"><input id="kb-search" type="search" placeholder="Begriffe durchsuchen …" autocomplete="off" aria-label="Suche"><div id="kb-results" class="search-results" hidden></div></div><div class="export-group no-print"><span class="exp-label2">Diese Seite:</span><button data-export="html" class="exp-btn" type="button" title="Als HTML-Datei herunterladen">HTML</button><button data-export="word" class="exp-btn" type="button" title="Als Word-Datei herunterladen">Word</button><button data-export="pdf" class="exp-btn print" type="button" title="Druckdialog oeffnen - dort als PDF speichern">PDF drucken / DRUCKEN</button></div></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+<main class="content">
+<article id="content"><nav class="crumb no-print"><a href="index.html">Start</a> &rsaquo; Agentensysteme</nav><h1>Filesystem (Dateisystem)</h1><p class="meta">Filesystem &middot; <span class="kat">Agentensysteme</span></p><p class="no-print" style="margin-top:2px"><a class="backlink" href="index.html#l1-filesystem">&larr; Zurück zur Kurzerklärung (Level 1)</a></p><section><h2>Kurzdefinition</h2><p>Das Filesystem ist die dateibaumbasierte Standardumgebung eines Coding-Agenten.</p></section><section><h2>Einfache Erklärung</h2><p>Der Agent arbeitet wie an einem Projektordner: Dateien öffnen, ändern, ausführen.</p></section><section><h2>Fachliche Erklärung</h2><p>Quellcode, <a class="kbref" href="index.html#l1-agents-md">AGENTS.md</a>, Skills, Build-Skripte und Tool-Configs liegen im Filesystem. Der <a class="kbref" href="index.html#l1-harness">Harness</a> richtet den Agenten auf einen bestimmten Dateipfad/Projektwurzel aus.</p></section><section><h2>Einordnung</h2><p><b>Kategorie:</b> Agentensysteme</p><p><b>Verwandte Begriffe:</b> <a href="environment.html">Environment (Umgebung)</a>, <a href="agents-md.html">AGENTS.md</a>, <a href="skill.html">Skill (Fähigkeit)</a>, <a href="sandbox.html">Sandbox</a></p><p><b>Abgrenzung zu ähnlichen Begriffen:</b> Eine konkrete (häufigste) Art von Umgebung; Umgebungen können auch Datenbanken/APIs sein.</p></section><section><h2>Typische Anwendungsfälle</h2><p>Coding-Agenten, die Projektdateien bearbeiten.</p></section><section><h2>Vorteile</h2><p>Vertrautes, mächtiges Arbeitsmodell für Software.</p></section><section><h2>Nachteile und Grenzen</h2><p>Falsche Projektwurzel/Sandbox-Pfad führt zu &#x27;Datei nicht gefunden&#x27;.</p></section><section><h2>Praxisbeispiele</h2><p>Wird <a class="kbref" href="index.html#l1-agents-md">AGENTS.md</a> nicht erkannt, läuft der Agent oft auf einem anderen Filesystem (z. B. <a class="kbref" href="index.html#l1-sandbox">Sandbox</a> auf falschen Ordner gemountet) - <a class="kbref" href="index.html#l1-harness">Harness</a> neu ausrichten.</p></section><section><h2>Bekannte Tools oder Produkte</h2><p>Read/Write/Bash-Werkzeuge der Coding-Harnesses.</p></section><section><h2>Typische Missverständnisse</h2><p>&#x27;Der Agent sieht meinen ganzen PC.&#x27; - Falsch: nur das angebundene Filesystem.</p></section><section><h2>Quellen und Referenzen</h2><ul><li><a href="https://www.aihero.dev/ai-coding-dictionary" target="_blank" rel="noopener">AI Coding Dictionary (Matt Pocock)</a></li><li><a href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank" rel="noopener">Anthropic - Claude Code Overview</a></li></ul></section><footer class="kb-foot">Zeitkritische Angaben (Modelle/Tools) recherchiert: Juni 2026. Inhalte ohne Gewähr - bitte Quellen und Aktualität prüfen.</footer></article>
+</main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>KB.init({page:'term', id:'filesystem'});</script>
+</body>
+</html>

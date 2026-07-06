@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Output-Token - KI-Knowledge-Base</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button id="menuToggle" class="menu-btn" type="button" aria-label="Menue ein-/ausblenden">&#9776;</button><a class="brand" href="index.html">KI-Knowledge-Base</a><div class="search-wrap"><input id="kb-search" type="search" placeholder="Begriffe durchsuchen …" autocomplete="off" aria-label="Suche"><div id="kb-results" class="search-results" hidden></div></div><div class="export-group no-print"><span class="exp-label2">Diese Seite:</span><button data-export="html" class="exp-btn" type="button" title="Als HTML-Datei herunterladen">HTML</button><button data-export="word" class="exp-btn" type="button" title="Als Word-Datei herunterladen">Word</button><button data-export="pdf" class="exp-btn print" type="button" title="Druckdialog oeffnen - dort als PDF speichern">PDF drucken / DRUCKEN</button></div></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+<main class="content">
+<article id="content"><nav class="crumb no-print"><a href="index.html">Start</a> &rsaquo; Grundlagen</nav><h1>Output-Token</h1><p class="meta">Output tokens &middot; <span class="kat">Grundlagen</span></p><p class="no-print" style="margin-top:2px"><a class="backlink" href="index.html#l1-output-tokens">&larr; Zurück zur Kurzerklärung (Level 1)</a></p><section><h2>Kurzdefinition</h2><p>Output-Token sind die vom <a class="kbref" href="index.html#l1-model">Modell</a> erzeugten <a class="kbref" href="index.html#l1-token">Token</a>; sie werden höher bepreist als <a class="kbref" href="index.html#l1-input-tokens">Input-Token</a>.</p></section><section><h2>Einfache Erklärung</h2><p>Was das <a class="kbref" href="index.html#l1-model">Modell</a> schreibt, ist teurer als das, was es liest. Kleine, gezielte Änderungen sparen also Geld.</p></section><section><h2>Fachliche Erklärung</h2><p>Die Erzeugung ist rechenintensiver als das Einlesen, daher der höhere Preis (oft ein Mehrfaches des Input-Preises).</p></section><section><h2>Einordnung</h2><p><b>Kategorie:</b> Grundlagen</p><p><b>Verwandte Begriffe:</b> <a href="token.html">Token</a>, <a href="input-tokens.html">Input-Token</a>, <a href="inference.html">Inferenz</a></p><p><b>Abgrenzung zu ähnlichen Begriffen:</b> Output-Token (erzeugt, teurer) vs. <a class="kbref" href="index.html#l1-input-tokens">Input-Token</a> (gesendet, günstiger).</p></section><section><h2>Typische Anwendungsfälle</h2><p>Kostenoptimierung: Diffs/Patches statt kompletter Neuausgaben.</p></section><section><h2>Vorteile</h2><p>Direkter Hebel zur Kostensenkung.</p></section><section><h2>Nachteile und Grenzen</h2><p>Hoher Anteil bei generativen, schreibintensiven Aufgaben.</p></section><section><h2>Praxisbeispiele</h2><p>Einen Coding-Agenten Edits statt ganzer Dateien ausgeben lassen senkt die Kosten spürbar.</p></section><section><h2>Bekannte Tools oder Produkte</h2><p>Nutzungs-/Kostenanzeigen der Anbieter.</p></section><section><h2>Typische Missverständnisse</h2><p>&#x27;Input und Output kosten gleich.&#x27; - Falsch: Output ist meist deutlich teurer.</p></section><section><h2>Quellen und Referenzen</h2><ul><li><a href="https://www.aihero.dev/ai-coding-dictionary" target="_blank" rel="noopener">AI Coding Dictionary (Matt Pocock)</a></li><li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic - Pricing</a></li></ul></section><footer class="kb-foot">Zeitkritische Angaben (Modelle/Tools) recherchiert: Juni 2026. Inhalte ohne Gewähr - bitte Quellen und Aktualität prüfen.</footer></article>
+</main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>KB.init({page:'term', id:'output-tokens'});</script>
+</body>
+</html>

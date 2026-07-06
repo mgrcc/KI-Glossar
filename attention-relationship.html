@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attention-Beziehung - KI-Knowledge-Base</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button id="menuToggle" class="menu-btn" type="button" aria-label="Menue ein-/ausblenden">&#9776;</button><a class="brand" href="index.html">KI-Knowledge-Base</a><div class="search-wrap"><input id="kb-search" type="search" placeholder="Begriffe durchsuchen …" autocomplete="off" aria-label="Suche"><div id="kb-results" class="search-results" hidden></div></div><div class="export-group no-print"><span class="exp-label2">Diese Seite:</span><button data-export="html" class="exp-btn" type="button" title="Als HTML-Datei herunterladen">HTML</button><button data-export="word" class="exp-btn" type="button" title="Als Word-Datei herunterladen">Word</button><button data-export="pdf" class="exp-btn print" type="button" title="Druckdialog oeffnen - dort als PDF speichern">PDF drucken / DRUCKEN</button></div></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+<main class="content">
+<article id="content"><nav class="crumb no-print"><a href="index.html">Start</a> &rsaquo; Grundlagen</nav><h1>Attention-Beziehung</h1><p class="meta">Attention relationship &middot; <span class="kat">Grundlagen</span></p><p class="no-print" style="margin-top:2px"><a class="backlink" href="index.html#l1-attention-relationship">&larr; Zurück zur Kurzerklärung (Level 1)</a></p><section><h2>Kurzdefinition</h2><p>Eine Attention-Beziehung ist die gewichtete Einflussnahme zwischen zwei <a class="kbref" href="index.html#l1-token">Token</a> im <a class="kbref" href="index.html#l1-context">Kontext</a> (Self-Attention).</p></section><section><h2>Einfache Erklärung</h2><p>Manche Wörter &#x27;gehören zusammen&#x27; und ziehen sich an; bei N <a class="kbref" href="index.html#l1-token">Token</a> gibt es grob N-Quadrat solcher Beziehungen.</p></section><section><h2>Fachliche Erklärung</h2><p>Self-Attention gewichtet alle Token-Paare; bedeutungsvolle Paare (&#x27;her&#x27;-&#x27;Sarah&#x27;, Aufruf-Definition) erhalten mehr Gewicht. Die Zahl der Beziehungen wächst quadratisch mit der Kontextlänge.</p></section><section><h2>Einordnung</h2><p><b>Kategorie:</b> Grundlagen</p><p><b>Verwandte Begriffe:</b> <a href="attention-budget.html">Attention-Budget</a>, <a href="attention-degradation.html">Attention-Degradation</a>, <a href="context-window.html">Kontextfenster (Context Window)</a>, <a href="token.html">Token</a></p><p><b>Abgrenzung zu ähnlichen Begriffen:</b> Eine einzelne Beziehung; das pro <a class="kbref" href="index.html#l1-token">Token</a> verteilbare Gewicht ist das <a class="kbref" href="index.html#l1-attention-budget">Attention-Budget</a>.</p></section><section><h2>Typische Anwendungsfälle</h2><p>Erklärt Verwechslungen und den Nutzen eindeutiger Benennung.</p></section><section><h2>Vorteile</h2><p>Grundmechanismus, der Bezüge im Text herstellt.</p></section><section><h2>Nachteile und Grenzen</h2><p>Quadratisches Wachstum; gleiche Tokenformen konkurrieren.</p></section><section><h2>Praxisbeispiele</h2><p>Werden zwei &#x27;user&#x27;-Symbole im Diff verwechselt, schärft Umbenennen die Paarungen.</p></section><section><h2>Bekannte Tools oder Produkte</h2><p>Modellintern (Transformer-Architektur).</p></section><section><h2>Typische Missverständnisse</h2><p>&#x27;Das <a class="kbref" href="index.html#l1-model">Modell</a> liest linear.&#x27; - Falsch: Es bezieht alle <a class="kbref" href="index.html#l1-token">Token</a> gewichtet aufeinander.</p></section><section><h2>Quellen und Referenzen</h2><ul><li><a href="https://www.aihero.dev/ai-coding-dictionary" target="_blank" rel="noopener">AI Coding Dictionary (Matt Pocock)</a></li><li><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Vaswani et al. - Attention Is All You Need</a></li></ul></section><footer class="kb-foot">Zeitkritische Angaben (Modelle/Tools) recherchiert: Juni 2026. Inhalte ohne Gewähr - bitte Quellen und Aktualität prüfen.</footer></article>
+</main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>KB.init({page:'term', id:'attention-relationship'});</script>
+</body>
+</html>
