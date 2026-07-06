@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suche - KI-Knowledge-Base</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><button id="menuToggle" class="menu-btn" type="button" aria-label="Menue ein-/ausblenden">&#9776;</button><a class="brand" href="index.html">KI-Knowledge-Base</a><div class="search-wrap"><input id="kb-search" type="search" placeholder="Begriffe durchsuchen …" autocomplete="off" aria-label="Suche"><div id="kb-results" class="search-results" hidden></div></div><div class="export-group no-print"><span class="exp-label2">Diese Seite:</span><button data-export="html" class="exp-btn" type="button" title="Als HTML-Datei herunterladen">HTML</button><button data-export="word" class="exp-btn" type="button" title="Als Word-Datei herunterladen">Word</button><button data-export="pdf" class="exp-btn print" type="button" title="Druckdialog oeffnen - dort als PDF speichern">PDF drucken / DRUCKEN</button></div></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+<main class="content">
+<div id="content"></div>
+</main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>KB.init({page:'search'});</script>
+</body>
+</html>

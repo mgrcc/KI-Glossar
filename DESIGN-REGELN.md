@@ -31,3 +31,24 @@
 ## Technik
 - Reine statische Website (HTML/CSS/JS), keine externen Abhängigkeiten; Druck/PDF über Browser-Druckdialog.
 - Suche, klappbares Menü (Pfeile ▾ aus / ▸ ein), sortierbare Tabelle (Begriff/Bedeutung/Kategorie) in `app.js`.
+
+## Deployment: GitHub Pages (öffentlich) — funktionierender Ablauf
+(Erprobt für Repo `mgrcc/KI-Glossar`, Ergebnis-URL `https://mgrcc.github.io/KI-Glossar/`.)
+
+Voraussetzung: Repo **öffentlich** (GitHub Pages im Free-Tarif nur bei öffentlichen Repos).
+
+Einmalige Einrichtung:
+1. Settings → Pages → **Source = „GitHub Actions"** (nicht „Deploy from a branch").
+2. **Genau EIN** Pages-Workflow unter `.github/workflows/deploy.yml`
+   (Vorlage `github-workflow/deploy.yml`: `actions/checkout@v5` → keine Node-20-Warnung, dazu `configure-pages@v5`,
+   `upload-pages-artifact@v3`, `deploy-pages@v5`, `path: '.'`). Keine zweite Pages-Vorlage (Jekyll/Static HTML) zusätzlich.
+3. Alte/konkurrierende Runs stoppen/löschen, dann Workflow neu ausführen bzw. Datei committen → Seite ist sofort da.
+
+Stolpersteine:
+- „Deployment failed, try again later." bei `deploy-pages` = meist Quelle noch nicht auf „GitHub Actions",
+  privates Repo im Free-Tarif, oder Environment-Regeln (`github-pages` → `main` erlauben). Auch temporäre GitHub-Störung → Re-run.
+- Node-20-Deprecation-Meldung ist eine **Warnung**, kein Abbruch.
+
+Updates: geänderte Dateien ins Repo laden → Workflow deployt automatisch (wenige Minuten).
+Sichtbarkeit: öffentliche Pages = für jeden mit Link sichtbar. Für firmenintern/geschützt →
+Azure Static Web Apps (`ANLEITUNG-Hosting-intern.html` + `KI-KNOWLEDGE-BASE-deploy.zip`).

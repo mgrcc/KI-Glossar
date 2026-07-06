@@ -1,0 +1,15 @@
+# GitLab Pages: veroeffentlicht die statische KI-Knowledge-Base.
+# Voraussetzung: GitLab Pages ist auf der Instanz aktiviert und ein Runner verfuegbar.
+# Die Pipeline kopiert alle Webdateien in den Ordner "public", den GitLab Pages ausliefert.
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - mkdir .public
+    - cp -r * .public
+    - mv .public public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
